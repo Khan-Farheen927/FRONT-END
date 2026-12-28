@@ -1,0 +1,16 @@
+HI Friends ,
+ How are you all doing ?, 
+ I am learning NodeJs , First Time, and I am enjoying it very much. 
+ Thanks for your support and guidance. 
+
+ Regards,
+ Farheen
+
+
+This is appended data
+ data is appended by promise based method
+ use appendFile method to append data in the file
+
+This is appended data
+ data is appended by promise based method
+ use appendFile method to append data in the file
